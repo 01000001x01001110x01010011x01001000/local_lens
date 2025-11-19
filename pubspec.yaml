@@ -30,14 +30,42 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  cupertino_icons: ^1.0.2
 
-  # The following adds the Cupertino Icons font to your application.
-  # Use with the CupertinoIcons class for iOS style icons.
-  cupertino_icons: ^1.0.8
+  # State management & DI
+  flutter_bloc: ^8.1.2
+  bloc: ^8.1.0
+  get_it: ^8.1.1
+  injectable: ^2.2.0 # optional - for codegen
+
+  # AR & camera
+  ar_flutter_plugin: ^0.7.0
+
+  # Maps & location
+  google_maps_flutter: ^2.4.0
+  geolocator: ^9.0.2
+
+  # Data storage
+  sqflite: ^2.2.8
+  path_provider: ^2.0.13
+  hive: ^2.2.3 # alternative
+
+  # Networking & serialization
+  dio: ^5.2.0
+  json_annotation: ^4.8.0
+
+  # LLM and caching helpers (wrapper + env)
+  flutter_dotenv: ^5.0.2
+  cached_network_image: ^3.2.3
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  build_runner: ^2.5.4
+  json_serializable: ^6.7.0
+  mocktail: ^0.3.0
+  lint: ^2.0.0
+
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
