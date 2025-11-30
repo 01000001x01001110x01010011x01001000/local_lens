@@ -3,7 +3,9 @@ import 'package:flutter/material.dart';
 class AppTheme {
   // Seed colors
   static const Color _seedLight = Color(0xFF1E88E5); // blue
-  static const Color _seedDark = Color(0xFF90CAF9); // light-blue for dark scheme accents
+  static const Color _seedDark = Color(
+    0xFF90CAF9,
+  ); // light-blue for dark scheme accents
 
   // Light theme
   static final ThemeData light = ThemeData(
@@ -13,7 +15,6 @@ class AppTheme {
       brightness: Brightness.light,
       primary: _seedLight,
       secondary: const Color(0xFF00BFA5),
-      background: const Color(0xFFF6F9FF),
       surface: Colors.white,
       error: const Color(0xFFB00020),
     ),
@@ -34,9 +35,7 @@ class AppTheme {
       ),
     ),
     textButtonTheme: TextButtonThemeData(
-      style: TextButton.styleFrom(
-        foregroundColor: _seedLight,
-      ),
+      style: TextButton.styleFrom(foregroundColor: _seedLight),
     ),
     inputDecorationTheme: InputDecorationTheme(
       filled: true,
@@ -55,8 +54,8 @@ class AppTheme {
     ),
     chipTheme: ChipThemeData.fromDefaults(
       secondaryColor: _seedLight,
-      brightness: Brightness.light,
-      primaryColor: _seedLight, labelStyle: const TextStyle(color: Colors.white),
+      primaryColor: _seedLight,
+      labelStyle: const TextStyle(color: Colors.white),
     ),
   );
 
@@ -69,7 +68,6 @@ class AppTheme {
       brightness: Brightness.dark,
       primary: _seedDark,
       secondary: const Color(0xFF80CBC4),
-      background: const Color(0xFF121212),
       surface: const Color(0xFF1E1E1E),
       error: const Color(0xFFCF6679),
       onPrimary: Colors.black,
@@ -91,9 +89,7 @@ class AppTheme {
       ),
     ),
     textButtonTheme: TextButtonThemeData(
-      style: TextButton.styleFrom(
-        foregroundColor: _seedDark,
-      ),
+      style: TextButton.styleFrom(foregroundColor: _seedDark),
     ),
     inputDecorationTheme: InputDecorationTheme(
       filled: true,
@@ -112,8 +108,8 @@ class AppTheme {
     ),
     chipTheme: ChipThemeData.fromDefaults(
       secondaryColor: _seedDark,
-      brightness: Brightness.dark,
-      primaryColor: _seedDark, labelStyle: const TextStyle(color: Colors.black),
+      primaryColor: _seedDark,
+      labelStyle: const TextStyle(color: Colors.black),
     ),
   );
 }

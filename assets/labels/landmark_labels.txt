@@ -1,0 +1,10 @@
+0 gateway of mumbai
+1 golden temple
+2 hawa mahal
+3 india gate
+4 meenakshi temple
+5 mysure palace
+6 qutub minar
+7 red fort
+8 taj mahal
+9 varanasi ghats

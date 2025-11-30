@@ -1,7 +1,17 @@
+import '../../domain/entities/landmark.dart';
+
 abstract class DiscoveryState {}
+
 class DiscoveryInitial extends DiscoveryState {}
+
 class DiscoveryScanning extends DiscoveryState {}
+
 class DiscoveryResult extends DiscoveryState {
-  final String name;
-  DiscoveryResult(this.name);
+  final Landmark landmark;
+  DiscoveryResult(this.landmark);
+}
+
+class DiscoveryError extends DiscoveryState {
+  final String message;
+  DiscoveryError(this.message);
 }

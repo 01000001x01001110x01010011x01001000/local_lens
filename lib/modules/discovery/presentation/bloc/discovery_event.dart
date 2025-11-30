@@ -1,6 +1,8 @@
 abstract class DiscoveryEvent {}
-class StartScan extends DiscoveryEvent {}
-class LandmarkFound extends DiscoveryEvent {
-  final String name;
-  LandmarkFound(this.name);
+
+class StartScan extends DiscoveryEvent {
+  final String imagePath;
+  StartScan(this.imagePath);
 }
+
+class ResetScan extends DiscoveryEvent {}
