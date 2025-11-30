@@ -19,8 +19,7 @@ class LandmarkResultCard extends StatelessWidget {
     final confidenceMatch = RegExp(
       r'(\d+\.?\d*)%',
     ).firstMatch(landmark.description);
-    final confidence =
-        confidenceMatch != null ? confidenceMatch.group(1) : null;
+    final confidence = confidenceMatch?.group(1);
 
     return Container(
       margin: const EdgeInsets.all(16),
